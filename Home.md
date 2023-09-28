@@ -1,7 +1,7 @@
 Welcome to the discopy wiki!
 
 * MVP List
-* Database Schema
-* Sample State
+* [Database Schema](https://github.com/MitchellKChan/discopy/wiki/Database-Schema)
+*[Sample State](https://github.com/MitchellKChan/discopy/wiki/Sample-State)
 * Frontend Routes and Components
 * [Backend Routes](https://github.com/MitchellKChan/discopy/wiki/Backend-Routes)
