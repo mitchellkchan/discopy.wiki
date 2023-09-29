@@ -34,14 +34,17 @@
 * `belongs_to :author`
 
 ## `links`
-| column name       | data type | details                        |
-|-------------------|-----------|--------------------------------|
-| `id`              | bigint    | not null, primary key          |
-| `first_user_id`            | string    | not null                       |
-| `second_user_id`       | integer   | not null, indexed, foreign key |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| column name       | data type | details                                          |
+|-------------------|-----------|--------------------------------------------------|
+| `id`              | bigint    | not null, primary key                            |
+| `linking_user_id` | integer   | not null                                         |
+| `linked_user_id`  | integer   | not null                                         |
+| `type`            | string    | not null, in `["friends", "pending", "blocked"]` |
+| `created_at`      | datetime  | not null                                         |
+| `updated_at`      | datetime  | not null                                         |
+* 
+
+[_links table schema reference_](https://stackoverflow.com/questions/379236/how-to-model-database-tables-for-implementing-friend-relationship)
 
 ## `servers`
 
-[_links table reference_](https://stackoverflow.com/questions/379236/how-to-model-database-tables-for-implementing-friend-relationship)
