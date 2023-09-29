@@ -15,10 +15,10 @@
 * indexed on `email, unique: true`
 * indexed on `session_token, unique: true`
 * `has_many :messages`
-* `has_many :associates`
-* `has_many :friends though :associates`
-* `has_many :friend_requests though :associates`
-* `has_many :blocks though :associates`
+* `has_many :links`
+* `has_many :friends though :links`
+* `has_many :friend_requests though :links`
+* `has_many :blocks though :links`
 * `has_many :servers`
 
 ## `messages`
@@ -33,7 +33,7 @@
 * index on `author_id`
 * `belongs_to :author`
 
-## `friends`
+## `links`
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -43,3 +43,5 @@
 | `updated_at`      | datetime  | not null                       |
 
 ## `servers`
+
+[_links table reference_](https://stackoverflow.com/questions/379236/how-to-model-database-tables-for-implementing-friend-relationship)
