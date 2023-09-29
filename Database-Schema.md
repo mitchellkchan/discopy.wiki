@@ -1,9 +1,9 @@
 # Postgres Database Schema
 
-### users
+## `users`
 
-### messages
+## `messages`
 
-### servers
+## `servers`
 
-### users
+## `users`
