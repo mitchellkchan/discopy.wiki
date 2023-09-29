@@ -6,7 +6,7 @@ Discopy, a Discord clone, is an instant messaging and VoIP social platform that 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating servers, sending and receiving friend requests)
 ### 3. Messages (10/09/2023, 3 days)
-* Logged in users can send direct messages to their friends
+* Logged in users can send direct messages to other users
 * Logged in users can receive direct messages from their friends
 * Logged in users can send messages in server text channels
 ### 4. Servers (10/12/2023, 2 days)
