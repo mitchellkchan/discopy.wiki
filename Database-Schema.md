@@ -118,12 +118,12 @@
 * `belongs_to :user_id`
 
 ## `channels`
-| column name         | data type | details               |
-|---------------------|-----------|-------------------- --|
-| `id`                | bigint    | not null, primary key |
-| `server_id`         | bigint    | not null, foreign key |
-| `created_at`        | datetime  | not null              |
-| `updated_at`        | datetime  | not null              |
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | bigint    | not null, primary key |
+| `server_id`  | bigint    | not null, foreign key |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
 * `server_id` references `servers`
 * `belongs_to :server_id`
 * `has_many :channel_messages`
