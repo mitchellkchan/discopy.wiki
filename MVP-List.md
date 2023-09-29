@@ -4,15 +4,20 @@ Discopy, a Discord clone, is an instant messaging and VoIP social platform that 
 ### 2. New account creation, login and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating servers, sending friend requests)
+* Users can't use certain features without logging in (creating servers, sending and receiving friend requests)
 ### 3. Servers
 * Logged in users can create servers
-* Logged in users can join, or request to join, existing servers
+* Logged in users can join discoverable servers, and request to join private servers
 * Logged in users can view text channels of servers they have joined
 ### 4. Friends
 * Logged in users can search for other users through text to send that user a friend request
-* Logged in users can send direct messages to friends in real time
-* Logged in users can receive direct messages from friends in real time
+* Logged in users can receive, accept, and decline friend requests
+* Logged in users can view lists of their online friends, all friends, pending friend requests, and blocked users
 ### 5. Messages
-### 6. Feature 4
+* Logged in users can send direct messages to their friends
+* Logged in users can receive direct messages from their friends
+* Logged in users can send messages in server text channels
+### 6. User Settings
+* Logged in users can edit account details (display name, username, email, phone number)
+* Logged in users can edit profile details (avatar, banner color, pronouns)
 ### 7. Production README
