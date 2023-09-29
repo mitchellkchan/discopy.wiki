@@ -15,12 +15,16 @@
 * indexed on `email, unique: true`
 * indexed on `session_token, unique: true`
 * `has_many :messages`
+* `has_many :direct_messages`
+* `has_many :received_messages through :direct_messages`
+* `has_many :channel_messages through :messages`
 * `has_many :links`
 * `belongs_to :links`
-* `has_many :friends though :links`
-* `has_many :friend_requests though :links`
-* `has_many :blocks though :links`
+* `has_many :friends through :links`
+* `has_many :friend_requests through :links`
+* `has_many :blocks through :links`
 * `has_many :servers`
+* `has_many :joined_servers`
 
 ## `messages`
 | column name         | data type | details                        |
@@ -37,20 +41,33 @@
 * `belongs_to :author`
 * `has_many :replies`
 * `belongs_to :parent_message`
+* `has_many :direct_messages`
 
 ## `direct_messages`
-| column name       | data type | details                                          |
-|-------------------|-----------|--------------------------------------------------|
-| `id`              | bigint    | not null, primary key                            |
-| `sent_message_id` | bigint    | not null, foreign key                            |
-| `receipient_id `  | bigint    | not null, foreign key                            |
-| `created_at`      | datetime  | not null                                         |
-| `updated_at`      | datetime  | not null                                         |
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| `id`              | bigint    | not null, primary key |
+| `sent_message_id` | bigint    | not null, foreign key |
+| `receipient_id `  | bigint    | not null, foreign key |
+| `created_at`      | datetime  | not null              |
+| `updated_at`      | datetime  | not null              |
 * `sent_message_id` references `messages`
 * `receipient_id ` references `users`
-* index on `[:linking_user_id, :linked_user_id], unique: true`
-* `belongs_to :linking_user`
-* `belongs_to :linked_user`
+* `belongs_to :sent_message`
+* `belongs_to :recepient`
+
+## `channel_messages`
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| `id`              | bigint    | not null, primary key |
+| `sent_message_id` | bigint    | not null, foreign key |
+| `channel_id `     | bigint    | not null, foreign key |
+| `created_at`      | datetime  | not null              |
+| `updated_at`      | datetime  | not null              |
+* `sent_message_id` references `messages`
+* `channel_id ` references `channels`
+* `belongs_to :sent_message`
+* `belongs_to :channel`
 
 ## `links`
 | column name       | data type | details                                          |
@@ -81,5 +98,8 @@
 * `creator_id` references `users`
 * index on `creator_id`
 * `belongs_to :creator`
+* `has_many :joined_servers`
+* `has_many :members through :joined_servers`
+* `has_many :text_channels`
 
-## `members`
+## `joined_servers`
