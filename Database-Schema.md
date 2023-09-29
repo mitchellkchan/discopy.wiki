@@ -16,6 +16,7 @@
 * indexed on `session_token, unique: true`
 * `has_many :messages`
 * `has_many :links`
+* `belongs_to :links`
 * `has_many :friends though :links`
 * `has_many :friend_requests though :links`
 * `has_many :blocks though :links`
@@ -46,7 +47,16 @@
 * `linked_user_id` references `users`
 * index on `[:linking_user_id, :linked_user_id], unique: true`
 * `belongs_to :linking_user`
+* `belongs_to :linked_user`
+
 [_links table schema reference_](https://stackoverflow.com/questions/379236/how-to-model-database-tables-for-implementing-friend-relationship)
 
 ## `servers`
-
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | bigint    | not null, primary key          |
+| `name`       | string    | not null                       |
+| `creator_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* 
