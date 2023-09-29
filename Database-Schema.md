@@ -12,6 +12,11 @@
 | `phone_number`    | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+* indexed on `email, unique: true`
+* indexed on `session_token, unique: true`
+* `has_many :messsages`
+* `has_many :friends`
+* `has_many :servers`
 
 ## `messages`
 | column name       | data type | details                        |
@@ -22,7 +27,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * `author_id` references `users`
-* indexed on `author_id`
+* index on `author_id`
 * `belongs_to :author`
 
 ## `servers`
