@@ -10,6 +10,9 @@ Discopy, a Discord clone, is an instant messaging and VoIP social platform that 
 * Logged in users can join, or request to join, existing servers
 * Logged in users can view text channels of servers they have joined
 ### 4. Friends
+* Logged in users can search for other users through text to send that user a friend request
+* Logged in users can send direct messages to friends in real time
+* Logged in users can receive direct messages from friends in real time
 ### 5. Messages
 ### 6. Feature 4
 ### 7. Production README
