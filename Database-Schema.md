@@ -42,6 +42,7 @@
 * `has_many :replies`
 * `belongs_to :parent_message`
 * `has_many :direct_messages`
+* `has_many :channel_messages`
 
 ## `direct_messages`
 | column name       | data type | details               |
@@ -115,3 +116,15 @@
 * index on `[:server_id, :user_id], unique: true`
 * `belongs_to :server_id`
 * `belongs_to :user_id`
+
+## `channels`
+| column name         | data type | details               |
+|---------------------|-----------|-------------------- --|
+| `id`                | bigint    | not null, primary key |
+| `server_id`         | bigint    | not null, foreign key |
+| `created_at`        | datetime  | not null              |
+| `updated_at`        | datetime  | not null              |
+* `server_id` references `servers`
+* `belongs_to :server_id`
+* `has_many :channel_messages`
+* `has_many :messages through :channel_messages`
