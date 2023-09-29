@@ -16,4 +16,4 @@
 
 ## `servers`
 
-## `users`
+## `friends`
