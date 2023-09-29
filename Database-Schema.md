@@ -37,13 +37,15 @@
 | column name       | data type | details                                          |
 |-------------------|-----------|--------------------------------------------------|
 | `id`              | bigint    | not null, primary key                            |
-| `linking_user_id` | integer   | not null                                         |
-| `linked_user_id`  | integer   | not null                                         |
+| `linking_user_id` | integer   | not null, indexed, foreign key                   |
+| `linked_user_id`  | integer   | not null, indexed, foreign key                   |
 | `type`            | string    | not null, in `["friends", "pending", "blocked"]` |
 | `created_at`      | datetime  | not null                                         |
 | `updated_at`      | datetime  | not null                                         |
-* 
-
+* `linking_user_id` references `users`
+* `linked_user_id` references `users`
+* index on `[:linking_user_id, :linked_user_id], unique: true`
+* `belongs_to :linking_user`
 [_links table schema reference_](https://stackoverflow.com/questions/379236/how-to-model-database-tables-for-implementing-friend-relationship)
 
 ## `servers`
