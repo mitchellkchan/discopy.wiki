@@ -103,3 +103,15 @@
 * `has_many :text_channels`
 
 ## `joined_servers`
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | bigint    | not null, primary key          |
+| `server_id`         | bigint    | not null, indexed, foreign key |
+| `user_id`           | bigint    | not null, indexed, foreign key |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+* `server_id` references `servers`
+* `user_id` references `users`
+* index on `[:server_id, :user_id], unique: true`
+* `belongs_to :server_id`
+* `belongs_to :user_id`
