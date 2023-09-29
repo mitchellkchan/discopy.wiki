@@ -14,8 +14,11 @@
 | `updated_at`      | datetime  | not null                  |
 * indexed on `email, unique: true`
 * indexed on `session_token, unique: true`
-* `has_many :messsages`
-* `has_many :friends`
+* `has_many :messages`
+* `has_many :associates`
+* `has_many :friends though :associates`
+* `has_many :friend_requests though :associates`
+* `has_many :blocks though :associates`
 * `has_many :servers`
 
 ## `messages`
@@ -30,6 +33,13 @@
 * index on `author_id`
 * `belongs_to :author`
 
-## `servers`
-
 ## `friends`
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `first_user_id`            | string    | not null                       |
+| `second_user_id`       | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `servers`
