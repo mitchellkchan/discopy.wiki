@@ -1,4 +1,7 @@
 Welcome to the discopy wiki!
+# Discopy Design Documents
+
+[Discopy Live](https://www.google.com/)
 
 * [MVP List](https://github.com/MitchellKChan/discopy/wiki/MVP-List)
 * [Database Schema](https://github.com/MitchellKChan/discopy/wiki/Database-Schema)
