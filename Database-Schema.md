@@ -53,7 +53,7 @@
 | `created_at`      | datetime  | not null              |
 | `updated_at`      | datetime  | not null              |
 * `sent_message_id` references `messages`
-* `receipient_id ` references `users`
+* `receipient_id` references `users`
 * `belongs_to :sent_message`
 * `belongs_to :recepient`
 
@@ -66,7 +66,7 @@
 | `created_at`      | datetime  | not null              |
 | `updated_at`      | datetime  | not null              |
 * `sent_message_id` references `messages`
-* `channel_id ` references `channels`
+* `channel_id` references `channels`
 * `belongs_to :sent_message`
 * `belongs_to :channel`
 
@@ -114,8 +114,8 @@
 * `server_id` references `servers`
 * `user_id` references `users`
 * index on `[:server_id, :user_id], unique: true`
-* `belongs_to :server_id`
-* `belongs_to :user_id`
+* `belongs_to :server`
+* `belongs_to :user`
 
 ## `channels`
 | column name  | data type | details               |
@@ -125,6 +125,6 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 * `server_id` references `servers`
-* `belongs_to :server_id`
+* `belongs_to :server`
 * `has_many :channel_messages`
 * `has_many :messages through :channel_messages`
