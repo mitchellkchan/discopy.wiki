@@ -1,37 +1,96 @@
 ```javascript
 {
     entities: {
+        loggedInUser: {
+            username: "discopyDemoUser",
+            displayName: "discopyDemoUser",
+            email: "discopyDemoUser@discopy.com",
+            phoneNumber: "123-456-7890"
+        },
         messages: {
+            1: {
+                id: 1,
+                body: "hello there",
+                authorId: 1,
+                parentMessageId: 4
+            }, 
+            2: {
+            },
+            3: {
+            },
+            4: {
+            },
+            5: {
+            },
+            6: {
+            },
         },
         friends: {
+            1: {
+            }, 
+            2: {
+            },
+            3: {
+            }
         },
         servers: {
+            1: {
+            }, 
+            2: {
+            },
+            3: {
+            }
         },
         channels: {
-        }
-    },
-    messages: {
-        1: {
-            "description": "The unique identifier for a product",
-            "type": "number"
-        },
-        2: {
-            "description": "Name of the product",
-            "type": "string"
-        },
-        3: {
-            "type": "number"
-        },
-        4: {
-            "type": "array",
-            "items": {
-                "type": "string"
+            1: {
+            }, 
+            2: {
+            },
+            3: {
+            },
+            4: {
             }
-        }
-    },
-    servers: {
-    },
-    channels: {
+        },
+        direct_messages: {
+            1: {
+            }, 
+            2: {
+            },
+            3: {
+            },
+            4: {
+            }
+        },
+        channel_messages: {
+            1: {
+            }, 
+            2: {
+            },
+            3: {
+            },
+            4: {
+            }
+        },
+        links: {
+            1: {
+            }, 
+            2: {
+            },
+            3: {
+            },
+            4: {
+            }
+        },
+        joined_servers: {
+            1: {
+            }, 
+            2: {
+            },
+            3: {
+            },
+            4: {
+            }
+        },
     },
     errors: {
         login: "Incorrect username/password combination",
