@@ -1,27 +1,41 @@
 ```javascript
 {
-    schema: "http://json-schema.org/draft-04/schema#",
-    "title": "Product",
-    "description": "A product from Acme's catalog",
-    "type": "object",
-    "properties": {
-        "id": {
+    entities: {
+        messages: {
+        },
+        friends: {
+        },
+        servers: {
+        },
+        channels: {
+        }
+    },
+    messages: {
+        1: {
             "description": "The unique identifier for a product",
             "type": "number"
         },
-        "name": {
+        2: {
             "description": "Name of the product",
             "type": "string"
         },
-        "price": {
+        3: {
             "type": "number"
         },
-        "tags": {
+        4: {
             "type": "array",
             "items": {
                 "type": "string"
             }
         }
+    },
+    servers: {
+    },
+    channels: {
+    },
+    errors: {
+        login: "Incorrect username/password combination",
+        signUpForm: "Email address already in use"
     },
     session: { currentUserId: 25 }
 }
