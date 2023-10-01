@@ -1,6 +1,6 @@
-```json
+```javascript
 {
-    "$schema": "http://json-schema.org/draft-04/schema#",
+    schema: "http://json-schema.org/draft-04/schema#",
     "title": "Product",
     "description": "A product from Acme's catalog",
     "type": "object",
@@ -23,6 +23,6 @@
             }
         }
     },
-    "required": ["id", "name", "price"]
+    session: { currentUserId: 25 }
 }
 ```
