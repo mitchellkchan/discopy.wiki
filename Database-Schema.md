@@ -101,7 +101,7 @@
 * `belongs_to :creator`
 * `has_many :joined_servers`
 * `has_many :members through :joined_servers`
-* `has_many :text_channels`
+* `has_many :channels`
 
 ## `joined_servers`
 | column name         | data type | details                        |
