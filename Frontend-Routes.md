@@ -16,6 +16,7 @@
   * `BlockedIndex`
     * `BlockedItem`
 * `/channels/@me/:userId`
+  * `UserShow`
   * `DMIndex`
     * `DMItem`
 * `/channels/:serverId`
