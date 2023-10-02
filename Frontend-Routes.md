@@ -4,5 +4,7 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/friends`
-  * `FriendsIndex`
+* `/channels/@me`
+  * `MeIndex`
+* `/channels/:channelId`
+  * `ChannelShow`
