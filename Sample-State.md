@@ -7,9 +7,9 @@
             email: "discopyDemoUser@discopy.com",
             phoneNumber: "123-456-7890", 
             servers: [1, 2, 3],
-            friends: [1],
-            pending: [2],
-            blocked: [3],
+            friends: [2],
+            pending: [3],
+            blocked: [4],
         },
         messages: {
             1: {
@@ -77,13 +77,29 @@
         },
         links: {
             1: {
+                id: 1,
+                linking_user_id: 1,
+                linked_user_id: 2,
+                type: "friends"
             }, 
             2: {
-            },
+                id: 2,
+                linking_user_id: 1,
+                linked_user_id: 2,
+                type: "friends"
+            }, 
             3: {
-            },
+                id: 3,
+                linking_user_id: 1,
+                linked_user_id: 3,
+                type: "pending"
+            }, 
             4: {
-            }
+                id: 4,
+                linking_user_id: 1,
+                linked_user_id: 4,
+                type: "blocked"
+            }, 
         },
         joined_servers: {
             1: {
