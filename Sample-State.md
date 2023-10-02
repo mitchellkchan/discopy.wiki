@@ -5,7 +5,11 @@
             username: "discopyDemoUser",
             displayName: "discopyDemoUser",
             email: "discopyDemoUser@discopy.com",
-            phoneNumber: "123-456-7890"
+            phoneNumber: "123-456-7890", 
+            servers: [1, 2, 3],
+            friends: [1],
+            pending: [2],
+            blocked: [3],
         },
         messages: {
             1: {
