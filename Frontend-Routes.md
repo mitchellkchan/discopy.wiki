@@ -5,6 +5,11 @@
 * `/signup`
   * `SessionForm`
 * `/channels/@me`
-  * `MeIndex`
+  * `DirectMessageIndex`
+    * `DirectMessageItem`
+  * `OnlineFriendIndex`
+    * `OnlineFriendItem`
+  * `AllFriendIndex`
+    * `AllFriendItem`
 * `/channels/:channelId`
   * `ChannelShow`
