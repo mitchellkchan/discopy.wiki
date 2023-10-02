@@ -11,5 +11,7 @@
     * `OnlineFriendItem`
   * `AllFriendIndex`
     * `AllFriendItem`
+  * `PendingFriendIndex`
+    * `PendingFriendItem`
 * `/channels/:channelId`
   * `ChannelShow`
