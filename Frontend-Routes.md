@@ -5,13 +5,18 @@
 * `/signup`
   * `SessionForm`
 * `/channels/@me`
-  * `DirectMessageIndex`
-    * `DirectMessageItem`
+  * `DMThreadIndex`
+    * `DMThreadItem`
   * `OnlineFriendIndex`
     * `OnlineFriendItem`
   * `AllFriendIndex`
     * `AllFriendItem`
-  * `PendingFriendIndex`
-    * `PendingFriendItem`
+  * `PendingRequestIndex`
+    * `PendingRequestItem`
+  * `BlockedIndex`
+    * `BlockedItem`
+* `/channels/@me/:userId`
+  * `DirectMessageIndex`
+    * `DirectMessageItem`
 * `/channels/:channelId`
   * `ChannelShow`
