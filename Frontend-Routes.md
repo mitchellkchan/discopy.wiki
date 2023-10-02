@@ -7,16 +7,18 @@
 * `/channels/@me`
   * `DMThreadIndex`
     * `DMThreadItem`
-  * `OnlineFriendIndex`
-    * `OnlineFriendItem`
-  * `AllFriendIndex`
-    * `AllFriendItem`
-  * `PendingRequestIndex`
-    * `PendingRequestItem`
+  * `OnlineIndex`
+    * `OnlineItem`
+  * `AllIndex`
+    * `AllItem`
+  * `PendingIndex`
+    * `PendingItem`
   * `BlockedIndex`
     * `BlockedItem`
 * `/channels/@me/:userId`
-  * `DirectMessageIndex`
-    * `DirectMessageItem`
-* `/channels/:channelId`
-  * `ChannelShow`
+  * `DMIndex`
+    * `DMItem`
+* `/channels/:serverId`
+  * `ServerShow`
+  * `ChannelIndex`
+    * `ChannelItem`
