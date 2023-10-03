@@ -5,11 +5,7 @@
             username: "discopyDemoUser",
             displayName: "discopyDemoUser",
             email: "discopyDemoUser@discopy.com",
-            phoneNumber: "123-456-7890", 
-            servers: [1, 2, 3],
-            friends: [2],
-            pending: [3],
-            blocked: [4],
+            phoneNumber: "123-456-7890"
         },
         messages: {
             1: {
@@ -19,6 +15,10 @@
                 parentMessageId: 4
             }, 
             2: {
+                id: 2,
+                body: "general kenobi",
+                authorId: 1,
+                parentMessageId: 4
             },
             3: {
             },
