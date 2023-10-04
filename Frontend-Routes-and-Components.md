@@ -21,7 +21,7 @@
   * `DMIndex`
     * `DMItem`
   * `UserProfile`
-* `/channels/:serverId`
+* `/channels/:serverId/:channelId`
   * `ChannelIndex`
     * `ChannelItem`
   * `MemberListIndex`
