@@ -124,6 +124,7 @@
 |--------------|-----------|-----------------------|
 | `id`         | bigint    | not null, primary key |
 | `server_id`  | bigint    | not null, foreign key |
+| `name`       | string    | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 * `server_id` references `servers`
