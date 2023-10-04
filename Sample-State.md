@@ -1,78 +1,29 @@
 ```javascript
 {
     entities: {
-        loggedInUser: {
+        currentUser: {
+            id: 2,
             username: "DemoUser",
             displayName: "demo-lition",
             email: "discopydemo@user.io",
-            phoneNumber: "1234567890"
+            phoneNumber: "1234567890",
+            avatar: "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dw9f3e00d3/images/funko/66312-1.png?sw=800&sh=800",
+            status: "Online",
         },
-        messages: {
+        users: {
             1: {
                 id: 1,
-                body: "hello there",
-                authorId: 1,
-                parentMessageId: 4
-            }, 
-            2: {
-                id: 2,
-                body: "general kenobi",
-                authorId: 1,
-                parentMessageId: 4
+                username: "mitchibonbon",
+                displayName: "mitchibonbon",
+                avatar: "",
+                status: "Offline"
             },
             3: {
-            },
-            4: {
-            },
-            5: {
-            },
-            6: {
-            },
-        },
-        friends: {
-            1: {
-            }, 
-            2: {
-            },
-            3: {
-            }
-        },
-        servers: {
-            1: {
-            }, 
-            2: {
-            },
-            3: {
-            }
-        },
-        channels: {
-            1: {
-            }, 
-            2: {
-            },
-            3: {
-            },
-            4: {
-            }
-        },
-        direct_messages: {
-            1: {
-            }, 
-            2: {
-            },
-            3: {
-            },
-            4: {
-            }
-        },
-        channel_messages: {
-            1: {
-            }, 
-            2: {
-            },
-            3: {
-            },
-            4: {
+                id: 3,
+                username: "myspacetom",
+                displayName: "Tom"
+                avatar: "https://pbs.twimg.com/profile_images/1237550450/mstom_400x400.jpg",
+                status: "Online"
             }
         },
         links: {
@@ -85,30 +36,98 @@
             2: {
                 id: 2,
                 linking_user_id: 1,
-                linked_user_id: 2,
-                type: "friends"
-            }, 
-            3: {
-                id: 3,
-                linking_user_id: 1,
                 linked_user_id: 3,
                 type: "pending"
+            }
+        },
+        messages: {
+            1: {
+                id: 1,
+                body: "Hello there",
+                authorId: 1,
+                parentMessageId: null,
+                createdAt: "2023-10-04T17:06:02.872Z"
             }, 
+            2: {
+                id: 2,
+                body: "Hello, I am Baymax. Your personal healthcare companion.",
+                authorId: 2,
+                parentMessageId: null,
+                createdAt: "2023-10-04T17:07:02.872Z"
+            },
+            3: {
+                id: 3,
+                body: "Here's a lollipop.",
+                authorId: 2,
+                parentMessageId: null,
+                createdAt: "2023-10-04T17:08:02.872Z"
+            }
+        },
+        servers: {
+            1: {
+                id: 1
+            }, 
+            2: {
+                id: 2
+            },
+            3: {
+                id: 3
+            }
+        },
+        channels: {
+            1: {
+                id: 1
+            }, 
+            2: {
+                id: 2
+            },
+            3: {
+                id: 3
+            },
             4: {
-                id: 4,
-                linking_user_id: 1,
-                linked_user_id: 4,
-                type: "blocked"
+                id: 4
+            }
+        },
+        direct_messages: {
+            1: {
+                id: 1
             }, 
+            2: {
+                id: 2
+            },
+            3: {
+                id: 3
+            },
+            4: {
+                id: 4
+            }
+        },
+        channel_messages: {
+            1: {
+                id: 1
+            }, 
+            2: {
+                id: 2
+            },
+            3: {
+                id: 3
+            },
+            4: {
+                id: 4
+            }
         },
         joined_servers: {
             1: {
+                id: 1
             }, 
             2: {
+                id: 2
             },
             3: {
+                id: 3
             },
             4: {
+                id: 4
             }
         },
     },
