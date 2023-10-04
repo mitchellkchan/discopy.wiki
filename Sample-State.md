@@ -8,7 +8,9 @@
             email: "discopydemo@user.io",
             phoneNumber: "1234567890",
             avatar: "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dw9f3e00d3/images/funko/66312-1.png?sw=800&sh=800",
+            aboutMe: "On a scale of one to ten, how would you rate your pain?",
             status: "Online",
+            customStatus: "I have some concerns."
         },
         users: {
             1: {
@@ -16,14 +18,17 @@
                 username: "mitchibonbon",
                 displayName: "mitchibonbon",
                 avatar: "",
-                status: "Offline"
+                status: "Offline",
+                customStatus: "They don't think it be like it is, but it do"
             },
             3: {
                 id: 3,
                 username: "myspacetom",
                 displayName: "Tom",
                 avatar: "https://pbs.twimg.com/profile_images/1237550450/mstom_400x400.jpg",
-                status: "Online"
+                aboutMe: "Hi I'm Tom"
+                status: "Online",
+                customStatus: "Join my channel!"
             }
         },
         links: {
