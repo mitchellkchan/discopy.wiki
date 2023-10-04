@@ -21,7 +21,7 @@
             3: {
                 id: 3,
                 username: "myspacetom",
-                displayName: "Tom"
+                displayName: "Tom",
                 avatar: "https://pbs.twimg.com/profile_images/1237550450/mstom_400x400.jpg",
                 status: "Online"
             }
