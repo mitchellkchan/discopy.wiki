@@ -112,6 +112,10 @@
             }
         },
     },
+    ui: {
+        loading: true/false,
+        modal: true/false
+    },
     errors: {
         login: "Login or password is invalid.",
         signUpForm: "Email address already in use."
