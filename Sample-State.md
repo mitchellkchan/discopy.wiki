@@ -61,73 +61,80 @@
                 authorId: 2,
                 parentMessageId: null,
                 createdAt: "2023-10-04T17:08:02.872Z"
+            },
+            4: {
+                id: 4,
+                body: "Welcome to Tom's Channel!",
+                authorId: 3,
+                parentMessageId: null,
+                createdAt: "2023-10-05T17:08:02.872Z"
             }
         },
         servers: {
             1: {
-                id: 1
+                id: 1,
+                name: "Big Hero 6 Fan Club", 
+                creator_id: 2,
+                public: true 
             }, 
             2: {
-                id: 2
-            },
-            3: {
-                id: 3
+                id: 2,
+                name: "Myspace", 
+                creator_id: 3,
+                public: true 
             }
         },
         channels: {
             1: {
-                id: 1
+                id: 1,
+                server_id: 1,
+                name: "Missions"
             }, 
             2: {
-                id: 2
+                id: 2,
+                server_id: 1,
+                name: "Armor-Designs"
             },
             3: {
-                id: 3
-            },
-            4: {
-                id: 4
+                id: 3,
+                server_id: 2,
+                name: "Toms-Channel"
             }
         },
         direct_messages: {
             1: {
-                id: 1
+                id: 1,
+                sent_message_id: 1,
+                receipient_id: 2
             }, 
             2: {
                 id: 2
+                sent_message_id: 2,
+                receipient_id: 1
             },
             3: {
                 id: 3
-            },
-            4: {
-                id: 4
+                sent_message_id: 3,
+                receipient_id: 1
             }
         },
         channel_messages: {
             1: {
-                id: 1
-            }, 
-            2: {
-                id: 2
-            },
-            3: {
-                id: 3
-            },
-            4: {
-                id: 4
+                id: 1,
+                sent_message_id: 4,
+                channel_id: 3
             }
         },
         joined_servers: {
             1: {
-                id: 1
+                id: 1,
+                server_id: 1,
+                user_id: 2
             }, 
             2: {
-                id: 2
-            },
-            3: {
-                id: 3
-            },
-            4: {
-                id: 4
+                id: 2,
+                server_id: 2,
+                user_id: 2
             }
         },
     },
