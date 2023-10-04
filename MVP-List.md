@@ -15,6 +15,7 @@ Discopy, a Discord clone, is an instant messaging and VoIP social platform that 
 ### 4. Friends (10/14/2023, 2 days)
 * Logged in users can search for other users through text to send that user a friend request
 * Logged in users can receive, accept, and decline friend requests
+* Logged in users can block other users
 * Logged in users can view lists of their online friends, all friends, pending friend requests, and blocked users
 
 ### 5. Servers (10/12/2023, 2 days)
