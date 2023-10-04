@@ -9,7 +9,9 @@
 | `email`           | string    | not null, indexed, unique                                                  |
 | `phone_number`    | string    |                                                                            |
 | `avatar`          | string    |                                                                            |
+| `about_me`        | string    |                                                                            |
 | `status`          | string    | not null, in `["Online", "Offline", "Idle", "Do Not Disturb", "Invisible]` |
+| `custom_status`   | string    |                                                                            |
 | `password_digest` | string    | not null                                                                   |
 | `session_token`   | string    | not null, indexed, unique                                                  |
 | `created_at`      | datetime  | not null                                                                   |
