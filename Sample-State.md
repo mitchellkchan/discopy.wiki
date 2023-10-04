@@ -113,9 +113,9 @@
         },
     },
     errors: {
-        login: "Incorrect username/password combination",
-        signUpForm: "Email address already in use"
+        login: "Login or password is invalid.",
+        signUpForm: "Email address already in use."
     },
-    session: { currentUserId: 25 }
+    session: { currentUserId: 2 }
 }
 ```
