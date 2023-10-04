@@ -35,7 +35,7 @@
             }, 
             2: {
                 id: 2,
-                linking_user_id: 1,
+                linking_user_id: 2,
                 linked_user_id: 3,
                 type: "pending"
             }
