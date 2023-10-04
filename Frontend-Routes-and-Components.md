@@ -15,11 +15,14 @@
     * `PendingItem`
   * `BlockedIndex`
     * `BlockedItem`
+  * `ActiveNowIndex`
+    * `ActiveNowItem`
 * `/channels/@me/:userId`
-  * `UserShow`
   * `DMIndex`
     * `DMItem`
+  * `UserProfile`
 * `/channels/:serverId`
-  * `ServerShow`
   * `ChannelIndex`
     * `ChannelItem`
+  * `MemberListIndex`
+    * `MemberListItem`
