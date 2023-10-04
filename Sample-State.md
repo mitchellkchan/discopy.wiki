@@ -2,10 +2,10 @@
 {
     entities: {
         loggedInUser: {
-            username: "discopyDemoUser",
-            displayName: "discopyDemoUser",
-            email: "discopyDemoUser@discopy.com",
-            phoneNumber: "123-456-7890"
+            username: "DemoUser",
+            displayName: "demo-lition",
+            email: "discopydemo@user.io",
+            phoneNumber: "1234567890"
         },
         messages: {
             1: {
