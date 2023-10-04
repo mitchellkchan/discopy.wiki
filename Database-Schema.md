@@ -49,7 +49,7 @@
 | `id`                | bigint    | not null, primary key          |
 | `body`              | string    | not null                       |
 | `author_id`         | bigint    | not null, indexed, foreign key |
-| `parent_message_id` | bigint    | not null, foreign key          |
+| `parent_message_id` | bigint    | foreign key                    |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 * `author_id` references `users`
