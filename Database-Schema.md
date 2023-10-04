@@ -34,7 +34,7 @@
 | `id`              | bigint    | not null, primary key                            |
 | `linking_user_id` | bigint    | not null, indexed, foreign key                   |
 | `linked_user_id`  | bigint    | not null, indexed, foreign key                   |
-| `type`            | string    | not null, in `["friends", "pending", "blocked"]` |
+| `type`            | string    | not null, in `["Friends", "Pending", "Blocked"]` |
 | `created_at`      | datetime  | not null                                         |
 | `updated_at`      | datetime  | not null                                         |
 * `linking_user_id` references `users`
