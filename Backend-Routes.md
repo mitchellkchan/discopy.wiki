@@ -25,7 +25,6 @@
 
 ### `joined_servers`
 * `POST /api/joined_servers` - create a joined_server
-* `PATCH /api/joined_servers/:id` - edit a joined_server
 * `DELETE /api/joined_servers/:id` - remove a joined_server
 
 ### `channels`
@@ -49,7 +48,6 @@
 
 ### `direct_messages`
 * `POST /api/direct_messages` - create a direct_message
-* `PATCH /api/direct_messages/:id` - edit a direct_message
 * `DELETE /api/direct_messages/:id` - remove a direct_message
 
 ### `links`
