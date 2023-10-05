@@ -40,7 +40,9 @@
 * `GET /api/messages` - return relevant messages for the logged in user: ( channel messages of relevant servers)
   * "Authored Messages": `author_id` is the logged in user's `id`
   * "Channel Messages": the logged in user's relevant channel(s)'s `id` is the `sendable_id` for the relevant `messages`
-  * "Direct Messages": `receipient_id` in the `direct_messages` join table for a `message` is the logged in user's `id`
+  * "Direct Messages": 
+    * either the `firstUserId` or `secondUserId` in the `direct_messages` join table for a `user` is the logged in user's `id`
+    * these `direct_messages`(s)'s `id` is the `sendable_id` for the relevant `messages`
 * `POST /api/messages` - create a message
 * `PATCH /api/messages/:id` - edit a message
 * `DELETE /api/messages/:id` - remove a message
