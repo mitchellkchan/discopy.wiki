@@ -31,7 +31,7 @@
 | `id`         | bigint    | not null, primary key          |
 | `name`       | string    | not null                       |
 | `creator_id` | bigint    | not null, indexed, foreign key |
-| `public`     | boolean   | not null, in `[true, false]`   |
+| `public`     | boolean   | in `[true, false]`             |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * `creator_id` references `users`
