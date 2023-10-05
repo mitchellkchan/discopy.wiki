@@ -31,18 +31,33 @@
                 customStatus: "Join my channel!"
             }
         },
-        links: {
+        joinedServers: {
             1: {
                 id: 1,
-                linking_user_id: 1,
-                linked_user_id: 2,
-                type: "friends"
+                serverId: 1,
+                userId: 2
             }, 
             2: {
                 id: 2,
-                linking_user_id: 2,
-                linked_user_id: 3,
-                type: "pending"
+                serverId: 2,
+                userId: 2
+            }
+        },
+        channels: {
+            1: {
+                id: 1,
+                serverId: 1,
+                name: "Missions"
+            }, 
+            2: {
+                id: 2,
+                serverId: 1,
+                name: "Armor-Designs"
+            },
+            3: {
+                id: 3,
+                serverId: 2,
+                name: "Toms-Channel"
             }
         },
         messages: {
@@ -51,6 +66,8 @@
                 body: "Hello there",
                 authorId: 1,
                 parentMessageId: null,
+                sendableId: 1,
+                sendableType: "directMessage",
                 createdAt: "2023-10-04T17:06:02.872Z"
             }, 
             2: {
@@ -58,6 +75,8 @@
                 body: "Hello, I am Baymax. Your personal healthcare companion.",
                 authorId: 2,
                 parentMessageId: null,
+                sendableId: 1,
+                sendableType: "directMessage",
                 createdAt: "2023-10-04T17:07:02.872Z"
             },
             3: {
@@ -65,6 +84,8 @@
                 body: "Here's a lollipop.",
                 authorId: 2,
                 parentMessageId: null,
+                sendableId: 1,
+                sendableType: "directMessage",
                 createdAt: "2023-10-04T17:08:02.872Z"
             },
             4: {
@@ -72,74 +93,30 @@
                 body: "Welcome to Tom's Channel!",
                 authorId: 3,
                 parentMessageId: null,
+                sendableId: 3,
+                sendableType: "channel",
                 createdAt: "2023-10-05T17:08:02.872Z"
             }
         },
-        servers: {
+        directMessages: {
             1: {
                 id: 1,
-                name: "Big Hero 6 Fan Club", 
-                creator_id: 2,
-                public: true 
+                firstUserId: 1,
+                secondUserId: 2
+            }
+        },
+        links: {
+            1: {
+                id: 1,
+                linkingUserId: 1,
+                linkedUserId: 2,
+                type: "Friends"
             }, 
             2: {
                 id: 2,
-                name: "Myspace", 
-                creator_id: 3,
-                public: true 
-            }
-        },
-        channels: {
-            1: {
-                id: 1,
-                server_id: 1,
-                name: "Missions"
-            }, 
-            2: {
-                id: 2,
-                server_id: 1,
-                name: "Armor-Designs"
-            },
-            3: {
-                id: 3,
-                server_id: 2,
-                name: "Toms-Channel"
-            }
-        },
-        direct_messages: {
-            1: {
-                id: 1,
-                sent_message_id: 1,
-                receipient_id: 2
-            }, 
-            2: {
-                id: 2
-                sent_message_id: 2,
-                receipient_id: 1
-            },
-            3: {
-                id: 3
-                sent_message_id: 3,
-                receipient_id: 1
-            }
-        },
-        channel_messages: {
-            1: {
-                id: 1,
-                sent_message_id: 4,
-                channel_id: 3
-            }
-        },
-        joined_servers: {
-            1: {
-                id: 1,
-                server_id: 1,
-                user_id: 2
-            }, 
-            2: {
-                id: 2,
-                server_id: 2,
-                user_id: 2
+                linkingUserId: 2,
+                linkedUserId: 3,
+                type: "Pending"
             }
         },
     },
@@ -147,10 +124,10 @@
         loading: true/false,
         modal: true/false
     },
-    errors: {
-        login: "Login or password is invalid.",
-        signUpForm: "Email address already in use."
-    },
+    errors: [
+        "Login or password is invalid.",
+        "Email address already in use."
+    ],
     session: { currentUserId: 2 }
 }
 ```
