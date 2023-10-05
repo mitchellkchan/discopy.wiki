@@ -85,7 +85,6 @@
 * `belongs_to :author`
 * `belongs_to :parent_message`
 * `belongs_to :sendable, polymorphic: true`
-* `has_many :replies`
 
 ## `direct_messages`
 | column name       | data type | details               |
