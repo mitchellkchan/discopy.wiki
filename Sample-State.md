@@ -126,10 +126,10 @@
         loading: true/false,
         modal: true/false
     },
-    errors: [
-        "Login or password is invalid.",
-        "Email address already in use."
-    ],
+    errors: {
+        login: ["Login or password is invalid."],
+        signup: ["Email address already in use."]
+    },
     session: { currentUserId: 2 }
 }
 ```
