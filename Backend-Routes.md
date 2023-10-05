@@ -9,20 +9,21 @@
 * `GET /api/session` - restore session
 * `POST /api/session` - log in user and return all relevant data for that user
   * `servers`
-    * "Created Servers": `creator_id` is the logged in user's `id`
-    * "Joined Servers": `user_id` in the `joined_servers` join table for a `server` is the logged in user's `id`
+    * Created Servers - `creator_id` is the logged in user's `id`
+    * Joined Servers - `user_id` in the `joined_servers` join table for a `server` is the logged in user's `id`
   * `channels`
-    * "Created Channels": `creator_id` is the logged in user's `id`
-    * "Joined Server Channels": the logged in user's relevant server(s)'s `id` is the `server_id` for the relevant `channels`
+    * Created Channels - `creator_id` is the logged in user's `id`
+    * Joined Server Channels - the logged in user's relevant server(s)'s `id` is the `server_id` for the relevant `channels`
   * `messages`
-    * "Authored Messages": `author_id` is the logged in user's `id`
-    * "Channel Messages": the logged in user's relevant channel(s)'s `id` is the `sendable_id` for the relevant `messages`
-    * "Direct Messages": 
-        * either the `firstUserId` or `secondUserId` in the `direct_messages` join table for a `user` is the logged in user's `id`
-        * these `direct_messages`(s)'s `id` is the `sendable_id` for the relevant `messages`
-  * `users`, depending on the `link` type:
-    * `"Friends"`: `linking_user_id` or `linked_user_id` is the logged in user's `id`
-    * `"Pending"` or `"Blocked"`: `linking_user_id` is the logged in user's `id`
+    * Authored Messages - `author_id` is the logged in user's `id`
+    * Channel Messages - the logged in user's relevant channel(s)'s `id` is the `sendable_id` for the relevant `messages`
+    * Direct Messages - 
+      * either the `firstUserId` or `secondUserId` in the `direct_messages` join table for a `user` is the logged in user's `id`
+      * these `direct_messages`(s)'s `id` is the `sendable_id` for the relevant `messages`
+  * `users`
+    * Direct Message Users - `id` is either the `firstUserId` or `secondUserId` in the `direct_messages` join table
+    * `"Friends"` - `id` is either the `linking_user_id` or `linked_user_id` in the `links` join table
+    * `"Pending"` or `"Blocked"` - `id` is the `linked_user_id` in the `links` join table
 * `DELETE /api/session` - log out
 
 ### `users`
