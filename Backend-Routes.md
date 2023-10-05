@@ -18,7 +18,7 @@
 * `GET /api/servers` - return relevant servers for the logged in user
   * "Created Servers": `creator_id` is the logged in user's `id`
   * "Joined Servers": `user_id` in the `joined_servers` join table for a `server` is the logged in user's `id`
-* `GET /api/servers:id` - return a server
+* `GET /api/servers/:id` - return a server
 * `POST /api/servers` - create a server
 * `PATCH /api/servers/:id` - edit a server
 * `DELETE /api/servers/:id` - remove a server
