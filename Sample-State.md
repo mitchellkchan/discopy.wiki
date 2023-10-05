@@ -31,16 +31,18 @@
                 customStatus: "Join my channel!"
             }
         },
-        joinedServers: {
+        servers: {
             1: {
                 id: 1,
-                serverId: 1,
-                userId: 2
+                name: "Big Hero 6 Fan Club", 
+                creatorId: 2,
+                public: true 
             }, 
             2: {
                 id: 2,
-                serverId: 2,
-                userId: 2
+                name: "Myspace", 
+                creatorId: 3,
+                public: true 
             }
         },
         channels: {
