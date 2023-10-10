@@ -46,12 +46,12 @@
 |---------------------|-----------|--------------------------------|
 | `id`                | bigint    | not null, primary key          |
 | `server_id`         | bigint    | not null, indexed, foreign key |
-| `creator_id`        | bigint    | not null, indexed, foreign key |
+| `member_id`         | bigint    | not null, indexed, foreign key |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 * `server_id` references `servers`
-* `creator_id` references `users`
-* index on `[:server_id, :creator_id], unique: true`
+* `member_id` references `users`
+* index on `[:server_id, :member_id], unique: true`
 * `belongs_to :server`
 * `belongs_to :user`
 
