@@ -26,7 +26,7 @@
                 username: "myspacetom",
                 displayName: "Tom",
                 avatar: "https://pbs.twimg.com/profile_images/1237550450/mstom_400x400.jpg",
-                aboutMe: "Hi I'm Tom"
+                aboutMe: "Hi I'm Tom",
                 status: "Online",
                 customStatus: "Join my channel!"
             }
