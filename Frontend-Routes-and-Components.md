@@ -1,23 +1,28 @@
 * `/`
   * `Splash`
 * `/login`
-  * `SessionForm`
+  * `LoginPage`
 * `/signup`
-  * `SessionForm`
+  * `RegisterPage`
 * `/channels/@me`
-  * `DMThreadIndex`
-    * `DMThreadItem`
-  * `OnlineIndex`
-    * `OnlineItem`
-  * `AllIndex`
-    * `AllItem`
-  * `PendingIndex`
-    * `PendingItem`
-  * `BlockedIndex`
-    * `BlockedItem`
-  * `ActiveNowIndex`
-    * `ActiveNowItem`
+  * `Application`
+    * `ChannelIndex`
+      * `ChannelItem`
+    * `DMThreadIndex`
+      * `DMThreadItem`
+    * `OnlineIndex`
+      * `OnlineItem`
+    * `AllIndex`
+      * `AllItem`
+    * `PendingIndex`
+      * `PendingItem`
+    * `BlockedIndex`
+      * `BlockedItem`
+    * `ActiveNowIndex`
+      * `ActiveNowItem`
 * `/channels/@me/:userId`
+  * `ChannelIndex`
+    * `ChannelItem`
   * `DMIndex`
     * `DMItem`
   * `UserProfile`
