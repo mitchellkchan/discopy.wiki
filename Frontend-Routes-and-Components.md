@@ -6,28 +6,37 @@
   * `RegisterPage`
 * `/channels/@me`
   * `Main`
-    * `ChannelIndex`
-      * `ChannelItem`
-    * `DMThreadIndex`
-      * `DMThreadItem`
-    * `OnlineIndex`
-      * `OnlineItem`
-    * `AllIndex`
-      * `AllItem`
-    * `PendingIndex`
-      * `PendingItem`
-    * `BlockedIndex`
-      * `BlockedItem`
+    * `ServerIndex`
+      * `ServerItem`
+    * `DirectMessageThreadIndex`
+      * `DirectMessageThreadItem`
+    * `LinkIndex`
+      * `OnlineIndex`
+        * `OnlineItem`
+      * `AllIndex`
+        * `AllItem`
+      * `PendingIndex`
+        * `PendingItem`
+      * `BlockedIndex`
+        * `BlockedItem`
     * `ActiveNowIndex`
       * `ActiveNowItem`
 * `/channels/@me/:userId`
-  * `ChannelIndex`
-    * `ChannelItem`
-  * `DMIndex`
-    * `DMItem`
-  * `UserProfile`
+  * `Main`
+    * `ServerIndex`
+      * `ServerItem`
+    * `DirectMessageThreadIndex`
+      * `DirectMessageThreadItem`
+    * `DirectMessageIndex`
+      * `DirectMessageItem`
+    * `UserProfile`
 * `/channels/:serverId/:channelId`
-  * `ChannelIndex`
-    * `ChannelItem`
-  * `MemberListIndex`
-    * `MemberListItem`
+  * `Main`
+    * `ServerIndex`
+      * `ServerItem`
+    * `ChannelIndex`
+      * `ChannelItem`
+    * `ChannelMessageIndex`
+      * `ChannelMessageItem`
+    * `MemberListIndex`
+      * `MemberListItem`
