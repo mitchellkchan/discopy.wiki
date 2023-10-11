@@ -5,7 +5,7 @@
 * `/signup`
   * `RegisterPage`
 * `/channels/@me`
-  * `Application`
+  * `Main`
     * `ChannelIndex`
       * `ChannelItem`
     * `DMThreadIndex`
