@@ -11,14 +11,14 @@
     * `DirectMessageThreadIndex`
       * `DirectMessageThreadItem`
     * `LinkIndex`
-      * `OnlineIndex`
-        * `OnlineItem`
-      * `AllIndex`
-        * `AllItem`
-      * `PendingIndex`
-        * `PendingItem`
-      * `BlockedIndex`
-        * `BlockedItem`
+      * `LinkTypeIndex`; for "Online" friends
+        * `LinkTypeItem`
+      * `LinkTypeIndex`; for all friends
+        * `LinkTypeItem`
+      * `LinkTypeIndex`; for "Pending" type links
+        * `LinkTypeItem`
+      * `LinkTypeIndex`; for "Blocked" type links
+        * `LinkTypeItem`
     * `ActiveNowIndex`
       * `ActiveNowItem`
 * `/channels/@me/:userId`
