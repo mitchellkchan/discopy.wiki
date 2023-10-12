@@ -129,7 +129,6 @@
     errors: {
         login: ["Login or password is invalid."],
         signup: ["Email address already in use."]
-    },
-    session: { currentUserId: 2 }
+    }
 }
 ```
