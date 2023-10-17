@@ -49,17 +49,17 @@
             1: {
                 id: 1,
                 serverId: 1,
-                name: "Missions"
+                name: "missions"
             }, 
             2: {
                 id: 2,
                 serverId: 1,
-                name: "Armor-Designs"
+                name: "armor-designs"
             },
             3: {
                 id: 3,
                 serverId: 2,
-                name: "Toms-Channel"
+                name: "toms-channel"
             }
         },
         messages: {
