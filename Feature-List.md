@@ -10,7 +10,6 @@ Discopy, a Discord clone, is an instant messaging and VoIP social platform that 
 ### 3. Servers (10/09/2023, 2 days)
 * Logged in users can create, update, and delete servers
 * Logged in users can join public servers
-* Logged in users can request to join private servers
 
 ### 4. Channels (10/11/2023, 2 days)
 * Logged in users can create, update, and delete channels within servers they have created
