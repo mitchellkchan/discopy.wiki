@@ -12,15 +12,12 @@ Discopy, a Discord clone, is an instant messaging and VoIP social platform that 
 * Logged in users can join public servers
 
 ### 4. Channels (10/11/2023, 2 days)
-* Logged in users can create, update, and delete channels within servers they have created
 * Logged in users can view channels within servers they have created or joined
 * Logged in users can create direct message, or "DM" channels with other users
 
-### 5. Messages (10/13/2023, 3 days)
+### 5. Channel Messages (10/13/2023, 3 days)
 * Logged in users can create, update and delete messages in channels
 * Logged in users can view messages in channels of servers they have joined or created
-* Logged in users can send DMs to other users
-* Logged in users can receive DMs from other users
 
 ### 6. Friends (10/16/2023, 2 days)
 * Logged in users can search for other users through text to send that user a friend request
@@ -30,6 +27,16 @@ Discopy, a Discord clone, is an instant messaging and VoIP social platform that 
 
 ### 7. Production README (10/17/2023, 0.5 days)
 
-### 8. Bonus: User Settings
+### 8. Bonus: Private Server Requests
+* Logged in users can request to join private servers
+
+### 9. Bonus: Channel CRUD
+* Logged in users can create, update, and delete channels within servers they have created
+
+### 10. Bonus: Direct Messages
+* Logged in users can send DMs to other users
+* Logged in users can receive DMs from other users
+
+### 12. Bonus: User Settings
 * Logged in users can edit account details (display name, username, email, phone number)
 * Logged in users can edit profile details (avatar, banner color, pronouns)
