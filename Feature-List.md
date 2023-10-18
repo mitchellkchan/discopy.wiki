@@ -37,6 +37,6 @@ Discopy, a Discord clone, is an instant messaging and VoIP social platform that 
 * Logged in users can send DMs to other users
 * Logged in users can receive DMs from other users
 
-### 12. Bonus: User Settings
+### 11. Bonus: User Settings
 * Logged in users can edit account details (display name, username, email, phone number)
 * Logged in users can edit profile details (avatar, banner color, pronouns)
