@@ -1,7 +1,7 @@
 Welcome to the discopy wiki!
 # Discopy Design Documents
 
-[Discopy Live](https://www.google.com/)
+[Discopy Live](https://discopy-edqd.onrender.com)
 
 * [Feature List](https://github.com/MitchellKChan/discopy/wiki/Feature-List)
 * [Database Schema](https://github.com/MitchellKChan/discopy/wiki/Database-Schema)
